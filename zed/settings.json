@@ -1,0 +1,73 @@
+{
+  "diff_view_style": "unified",
+  "cli_default_open_behavior": "existing_window",
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "right",
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "instrumentation": {
+    "performance_profiler": {
+      "enabled": false,
+    },
+  },
+  "agent": {
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-5.5",
+      "enable_thinking": true,
+      "effort": "medium",
+    },
+    "dock": "right",
+    "sidebar_side": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "minimap": {
+    "show": "always",
+  },
+  "vim_mode": true,
+  "mouse_wheel_zoom": true,
+  "icon_theme": "Material Icon Theme",
+  "ui_font_size": 16,
+  "buffer_font_size": 12.0,
+  "buffer_font_family": "JetBrains Mono",
+  "ui_font_family": "JetBrains Mono",
+  "ui_font_fallbacks": ["Fira Code", "Consolas"],
+  "buffer_font_fallbacks": ["Fira Code", "Consolas", "Courier New"],
+  "buffer_font_features": {
+    "liga": true
+  },
+  "ui_font_features": {
+    "liga": true
+  },
+  "soft_wrap": "editor_width",
+  "base_keymap": "VSCode",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark Pro Max",
+  },
+  "terminal": {
+    "font_size": 14,
+    "blinking": "on",
+    "copy_on_select": true,
+    "cursor_shape": "underline",
+    "font_family": "JetBrains Mono",
+    "working_directory": "current_project_directory",
+    "font_features": {
+      "liga": true
+    },
+    "shell": {
+      "program": "C:\\Program Files\\Git\\bin\\bash.exe",
+    },
+  }
+}
