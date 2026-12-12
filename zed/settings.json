@@ -104,7 +104,8 @@
       "interval_secs": 300,
     },
     "inline_blame": {
-      "delay_ms": 150,
+      "delay_ms": 500,
+      "location": "status_bar",
       "show_commit_summary": true,
     },
     "date_format": "%I:%M %P %d-%m-%Y",
