@@ -1,44 +1,64 @@
 {
-  "feature_flags": {
-    "notebooks": "on",
-    "tabular-data-preview": "on",
-  },
-  "jupyter": {
-    "enabled": false,
-  },
-  "agent_servers": {
-    "opencode": {
-      "default_config_options": {
-        "model": "opencode/deepseek-v4.1-flash-free",
-      },
-      "type": "registry",
-    },
-    "github-copilot-cli": {
-      "type": "registry",
+  "vim_mode": true,
+  "base_keymap": "VSCode",
+  "format_on_save": "on",
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000,
     },
   },
-  "status_bar": {
-    "active_encoding_button": "disabled",
+  "soft_wrap": "editor_width",
+  "colorize_brackets": true,
+  "jsx_tag_auto_close": {
+    "enabled": true,
   },
-  "show_edit_predictions": false,
-  "wsl_connections": [
-    {
-      "distro_name": "Ubuntu",
-      "user": null,
-      "projects": [
-        {
-          "paths": ["/home/abdur"],
-        },
-        {
-          "paths": ["/home/abdur/testing"],
-        },
-      ],
+  "prettier": {
+    "allowed": true,
+  },
+  "minimap": {
+    "show": "always",
+  },
+  "show_edit_predictions": true,
+  "edit_predictions": {
+    "mode": "eager",
+    "provider": "copilot",
+    "copilot": {
+      "enable_next_edit_suggestions": false,
     },
-  ],
-  "diff_view_style": "unified",
-  "cli_default_open_behavior": "existing_window",
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark Pro Glass",
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme",
+  },
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_size": 14,
+  "buffer_line_height": "comfortable",
+  "buffer_font_features": {
+    "liga": true,
+  },
+  "ui_font_family": "JetBrains Mono",
+  "ui_font_size": 16,
+  "ui_font_features": {
+    "liga": true,
+  },
+  "agent_buffer_font_family": "JetBrains Mono",
+  "agent_ui_font_family": "JetBrains Mono",
+  "agent_ui_font_size": 16,
+  "mouse_wheel_zoom": true,
+  "project_panel": {
+    "dock": "left",
+  },
   "outline_panel": {
     "dock": "left",
+    "git_status": true,
+    "file_icons": true,
+    "folder_indicator": "icon",
   },
   "collaboration_panel": {
     "dock": "left",
@@ -46,86 +66,73 @@
   "git_panel": {
     "dock": "right",
   },
-  "project_panel": {
-    "dock": "left",
-  },
-  "instrumentation": {
-    "performance_profiler": {
-      "enabled": false,
-    },
+  "status_bar": {
+    "cursor_position_button": true,
   },
   "agent": {
-    "commit_message_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-6-luna",
-      "enable_thinking": false,
-    },
+    "default_profile": "write",
+    "dock": "right",
     "threads_sidebar": {
       "position": "right",
     },
-    "sandbox_permissions": {
-      "warn_ntfs_grants": false,
-    },
-    "inline_assistant_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-5.5",
+    "show_turn_stats": true,
+    "commit_message_model": {
+      "provider": "opencode",
+      "model": "go/deepseek-v4.1-flash",
       "enable_thinking": false,
     },
-    "default_profile": "write",
-    "default_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-5.6-luna",
-      "enable_thinking": true,
-      "effort": "medium",
+    "commit_message_instructions": "Always write git commit messages using Conventional Commits: <type>(<optional scope>): <short description>\nAllowed types: feat, fix, refactor, docs, test, chore, perf, style, ci.\nRules:\n- Use imperative mood (e.g., \"add\", \"fix\", not \"added\").\n- Keep subject under 50 chars, lowercase, no trailing period.\n- Use `!` after type/scope and a `BREAKING CHANGE:` footer for breaking changes.\n- Include a body only if the \"why\" isn't obvious (wrap at 72 chars).\n- Keep each commit focused on a single logical change.",
+    "inline_assistant_model": {
+      "provider": "opencode",
+      "model": "go/muse-ember-1.1-free",
+      "enable_thinking": false,
     },
-    "dock": "right",
-    "favorite_models": [],
-    "model_parameters": [],
   },
-  "minimap": {
-    "show": "always",
+  "agent_servers": {
+    "opencode": {
+      "type": "registry",
+      "default_config_options": {
+        "mode": "build",
+        "model": "opencode/deepseek-v4.1-flash-free",
+        "effort": "default",
+      },
+    },
   },
-  "vim_mode": true,
-  "mouse_wheel_zoom": true,
-  "icon_theme": {
-    "mode": "dark",
-    "light": "Material Icon Theme",
-    "dark": "Material Icon Theme",
+  "git": {
+    "auto_fetch": {
+      "enabled": true,
+      "interval_secs": 300,
+    },
+    "inline_blame": {
+      "delay_ms": 150,
+      "show_commit_summary": true,
+    },
+    "date_format": "%I:%M %P %d-%m-%Y",
+    "worktree_directory": ".git/zed-worktrees",
   },
-  "buffer_font_size": 14,
-  "buffer_font_family": "JetBrains Mono",
-  "buffer_line_height": "comfortable",
-  "buffer_font_fallbacks": ["Consolas", "Courier New"],
-  "ui_font_size": 16,
-  "ui_font_family": "JetBrains Mono",
-  "ui_font_fallbacks": ["Consolas"],
-  "buffer_font_features": {
-    "liga": true,
-  },
-  "ui_font_features": {
-    "liga": true,
-  },
-  "soft_wrap": "editor_width",
-  "base_keymap": "VSCode",
-  "theme": {
-    "mode": "dark",
-    "light": "One Light",
-    "dark": "One Dark Pro Glass",
-  },
+  "diff_view_style": "split",
   "terminal": {
+    "font_family": "JetBrains Mono",
     "font_size": 14,
     "line_height": "comfortable",
-    "blinking": "on",
-    "copy_on_select": true,
-    "cursor_shape": "underline",
-    "font_family": "JetBrains Mono",
-    "working_directory": "current_project_directory",
     "font_features": {
       "liga": true,
     },
+    "blinking": "on",
+    "cursor_shape": "underline",
+    "copy_on_select": true,
+    "working_directory": "current_project_directory",
     "shell": {
-      "program": "C:\\Users\\Abdur Rab\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
+      "program": "C:\\Program Files\\Git\\bin\\bash.exe",
     },
   },
-  "format_on_save": "on",
+  "default_open_behavior": "new_window",
+  "cli_default_open_behavior": "new_window",
+  "feature_flags": {
+    "notebooks": "on",
+    "tabular-data-preview": "on",
+  },
+  "jupyter": {
+    "enabled": false,
+  },
 }
