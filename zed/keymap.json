@@ -1,10 +1,36 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
 [
   {
     "context": "Workspace",
     "bindings": {
       "shift shift": "file_finder::Toggle",
-      "ctrl-2": "workspace::ActivateLastPane",
-      "ctrl-1": "workspace::ActivatePreviousPane",
+    },
+  },
+  {
+    "context": "Dock",
+    "bindings": {
+      "ctrl-w h": "workspace::ActivatePaneLeft",
+      "ctrl-w l": "workspace::ActivatePaneRight",
+      "ctrl-w k": "workspace::ActivatePaneUp",
+      "ctrl-w j": "workspace::ActivatePaneDown",
+    },
+  },
+  {
+    "context": "VimControl && !menu",
+    "bindings": {
+      "space w": "workspace::Save",
+      "space e": "project_panel::ToggleFocus",
+      "space t": "terminal_panel::Toggle",
+      "space f": "file_finder::Toggle",
+      "space /": "pane::DeploySearch",
+      "space a": "editor::ToggleCodeActions",
+      "space q": ["pane::CloseActiveItem", { "close_pinned": false }],
     },
   },
   {
@@ -14,9 +40,15 @@
     },
   },
   {
-    "context": "Editor",
+    "context": "GitPanel || CommitEditor > Editor || GitCommit > Editor && mode == auto_height",
     "bindings": {
-      "ctrl-shift-enter": "editor::GoToDefinition",
+      "ctrl-enter": "git::Commit",
+    },
+  },
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-enter": "assistant::InlineAssist",
     },
   },
   {
@@ -40,7 +72,7 @@
     "bindings": {
       "ctrl-enter": "notebook::Run",
       "ctrl-m": "notebook::AddCodeBlock",
-      "ctrl-shift-d": "notebook::DeleteCell",
+      "ctrl-d": "notebook::DeleteCell",
       "ctrl-shift-c": "notebook::ClearOutputs",
       "delete": "notebook::DeleteCell",
       "ctrl-shift-up": "notebook::MoveCellUp",
