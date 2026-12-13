@@ -116,6 +116,7 @@
     "context": "Editor",
     "bindings": {
       "alt-g c": "editor::OpenGitBlameCommit",
+      "alt-g d": "editor::GoToDefinition",
     },
   },
 ]
