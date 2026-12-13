@@ -29,8 +29,41 @@
       "space t": "terminal_panel::Toggle",
       "space f": "file_finder::Toggle",
       "space /": "pane::DeploySearch",
+      "space g": "go_to_line::Toggle",
       "space a": "editor::ToggleCodeActions",
       "space q": ["pane::CloseActiveItem", { "close_pinned": false }],
+
+      // git (neogit/gitsigns style)
+      "space g g": "git_panel::ToggleFocus",
+      "space g d": "git::Diff",
+      "space g b": "git::Blame",
+      "space g c": "editor::OpenGitBlameCommit",
+      "space g t": "editor::ToggleGitBlameInline",
+
+      // code (conform.nvim style)
+      "space c f": "editor::Format",
+      "space c o": "editor::OrganizeImports",
+      "space c r": "editor::Rename",
+      "space c a": "editor::ToggleCodeActions",
+
+      // diagnostics
+      "space x": "diagnostics::Deploy",
+
+      // pickers/buffers
+      "space b b": "tab_switcher::Toggle",
+      "space b o": "pane::CloseOtherItems",
+      "space r": "projects::OpenRecent",
+
+      // yank paths
+      "space y p": "workspace::CopyPath",
+      "space y r": "workspace::CopyRelativePath",
+
+      // ui toggles
+      "space u w": "editor::ToggleSoftWrap",
+      "space u i": "editor::ToggleInlayHints",
+      "space u l": "editor::ToggleLineNumbers",
+
+      "space z": "workspace::ToggleZoom",
     },
   },
   {
@@ -77,6 +110,12 @@
       "delete": "notebook::DeleteCell",
       "ctrl-shift-up": "notebook::MoveCellUp",
       "ctrl-shift-down": "notebook::MoveCellDown",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-g c": "editor::OpenGitBlameCommit",
     },
   },
 ]
